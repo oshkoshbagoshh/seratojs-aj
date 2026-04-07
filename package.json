@@ -24,6 +24,6 @@
   },
   "homepage": "https://github.com/bcollazo/seratojs#readme",
   "devDependencies": {
-    "jest": "^27.3.1"
+    "jest": "^30.3.0"
   }
 }
